@@ -1,0 +1,667 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Açaí Expresso da Lara</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo">
+    </div>
+
+    <nav>
+
+        <a href="#inicio">Início</a>
+
+        <a href="#sobre">Sobre</a>
+
+        <a href="#espaco">Espaço</a>
+
+        <a href="#cardapio">Cardápio</a>
+
+        <a href="#localizacao">Localização</a>
+
+        <a href="#contato">Contato</a>
+
+    </nav>
+
+    <div class="carrinho-btn" onclick="toggleCarrinho()">
+
+        <i class="fas fa-shopping-cart"></i>
+
+        <span id="contador">0</span>
+
+    </div>
+
+</header>
+
+<section class="hero" id="inicio">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <img
+        src="img/logo.png"
+        alt="Logo"
+        class="hero-logo">
+
+        <h1>
+            Muito Mais Que Açaí
+        </h1>
+
+        <p>
+
+            Taças especiais, barcas premium,
+            chapas deliciosas e um ambiente
+            incrível para toda a família.
+
+        </p>
+
+        <a href="#cardapio" class="btn">
+
+            Ver Cardápio
+
+        </a>
+
+    </div>
+
+</section>
+
+<section class="sobre" id="sobre">
+
+    <div class="sobre-texto">
+
+        <h2>Sobre Nós</h2>
+
+        <p>
+
+            O Açaí Expresso da Lara é uma das
+            referências em Palmas quando o assunto
+            é sabor, qualidade e ambiente familiar.
+
+        </p>
+
+        <p>
+
+            Trabalhamos diariamente para oferecer
+            experiências únicas através de nossas
+            taças, barcas, chapas especiais e um
+            espaço diferenciado para nossos clientes.
+
+        </p>
+
+        <p>
+
+            Nossa missão é proporcionar momentos
+            inesquecíveis para amigos e famílias
+            em um ambiente agradável e acolhedor.
+
+        </p>
+
+    </div>
+
+    <div class="sobre-img">
+
+        <img
+        src="img/portao.jpg"
+        alt="Entrada do estabelecimento">
+
+    </div>
+
+</section>
+
+<section class="espaco" id="espaco">
+
+    <h2>Conheça Nosso Espaço</h2>
+
+    <div class="espaco-grid">
+
+        <div>
+
+            <img
+            src="img/piscina.jpg"
+            alt="Área de lazer">
+
+        </div>
+
+        <div>
+
+            <h3>Área de Lazer</h3>
+
+            <p>
+
+                Além do melhor açaí da cidade,
+                contamos com um ambiente amplo,
+                confortável e preparado para
+                receber toda a família.
+
+            </p>
+
+            <ul>
+
+                <li>✔ Ambiente familiar</li>
+
+                <li>✔ Área de lazer</li>
+
+                <li>✔ Atendimento diferenciado</li>
+
+                <li>✔ Espaço amplo e confortável</li>
+
+                <li>✔ Estrutura moderna</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="numeros">
+
+    <div class="numero">
+
+        <h3 data-numero="1400">0</h3>
+
+        <p>Avaliações</p>
+
+    </div>
+
+    <div class="numero">
+
+        <h3 data-numero="5000">0</h3>
+
+        <p>Clientes Atendidos</p>
+
+    </div>
+
+    <div class="numero">
+
+        <h3 data-numero="100">0</h3>
+
+        <p>Sabores Servidos</p>
+
+    </div>
+
+    <div class="numero">
+
+        <h3 data-numero="10">0</h3>
+
+        <p>Anos de História</p>
+
+    </div>
+
+</section>
+
+<section class="destaques">
+
+    <h2>Nossos Diferenciais</h2>
+
+    <div class="cards">
+
+        <a href="#tacas" class="card-link">
+
+            <div class="card">
+
+                <div class="icone">
+
+                    🍧
+
+                </div>
+
+                <h3>
+
+                    Taças Exclusivas
+
+                </h3>
+
+                <p>
+
+                    Conheça nossas taças
+                    mais famosas.
+
+                </p>
+
+            </div>
+
+        </a>
+
+        <a href="#barcas" class="card-link">
+
+            <div class="card">
+
+                <div class="icone">
+
+                    🚤
+
+                </div>
+
+                <h3>
+
+                    Barcas Premium
+
+                </h3>
+
+                <p>
+
+                    Produtos especiais
+                    para compartilhar.
+
+                </p>
+
+            </div>
+
+        </a>
+
+        <a href="#chapas" class="card-link">
+
+            <div class="card">
+
+                <div class="icone">
+
+                    🥩
+
+                </div>
+
+                <h3>
+
+                    Chapas Especiais
+
+                </h3>
+
+                <p>
+
+                    Pratos preparados
+                    com muito sabor.
+
+                </p>
+
+            </div>
+
+        </a>
+
+        <a href="#espaco" class="card-link">
+
+            <div class="card">
+
+                <div class="icone">
+
+                    🏊
+
+                </div>
+
+                <h3>
+
+                    Área de Lazer
+
+                </h3>
+
+                <p>
+
+                    Um espaço pensado
+                    para toda a família.
+
+                </p>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+```
+```html
+<section id="cardapio">
+
+    <h2>Nosso Cardápio</h2>
+
+    <!-- TAÇAS -->
+
+    <h3 class="categoria" id="tacas">
+        🍧 Taças Especiais
+    </h3>
+
+    <div class="produtos">
+
+        <div class="produto">
+
+            <img src="img/taca-branca.jpg" alt="Taça Suprema">
+
+            <h3>Taça Suprema da Lara</h3>
+
+            <p>
+                Deliciosa combinação de açaí,
+                frutas e coberturas especiais.
+            </p>
+
+            <span>R$ 25,00</span>
+
+            <button onclick="adicionarCarrinho('Taça Suprema da Lara',25)">
+                Adicionar
+            </button>
+
+        </div>
+
+        <div class="produto">
+
+            <img src="img/chapeudebruxo.jpg" alt="Chapéu de Bruxo">
+
+            <h3>Chapéu de Bruxo</h3>
+
+            <p>
+                Uma das sobremesas mais famosas da casa.
+            </p>
+
+            <span>R$ 29,90</span>
+
+            <button onclick="adicionarCarrinho('Chapéu de Bruxo',29.9)">
+                Adicionar
+            </button>
+
+        </div>
+
+        <div class="produto">
+
+            <img src="img/acai-copo.jpg" alt="Açaí Tradicional">
+
+            <h3>Açaí Tradicional</h3>
+
+            <p>
+                Açaí cremoso com acompanhamentos.
+            </p>
+
+            <span>R$ 15,00</span>
+
+            <button onclick="adicionarCarrinho('Açaí Tradicional',15)">
+                Adicionar
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- BARCAS -->
+
+    <h3 class="categoria" id="barcas">
+        🚤 Barcas Premium
+    </h3>
+
+    <div class="produtos">
+
+        <div class="produto">
+
+            <img src="img/barca-doce.jpg" alt="Barca Premium">
+
+            <h3>Barca Premium</h3>
+
+            <p>
+                Ideal para compartilhar com amigos.
+            </p>
+
+            <span>R$ 49,90</span>
+
+            <button onclick="adicionarCarrinho('Barca Premium',49.9)">
+                Adicionar
+            </button>
+
+        </div>
+
+        <div class="produto">
+
+            <img src="img/barca-familia.jpg" alt="Barca Família">
+
+            <h3>Barca Família</h3>
+
+            <p>
+                Tamanho especial para toda família.
+            </p>
+
+            <span>R$ 69,90</span>
+
+            <button onclick="adicionarCarrinho('Barca Família',69.9)">
+                Adicionar
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- CHAPAS -->
+
+    <h3 class="categoria" id="chapas">
+        🥩 Chapas Especiais
+    </h3>
+
+    <div class="produtos">
+
+        <div class="produto">
+
+            <img src="img/chapacarne.jpg" alt="Chapa Mista">
+
+            <h3>Chapa Mista Especial</h3>
+
+            <p>
+                Carnes selecionadas e acompanhamentos.
+            </p>
+
+            <span>R$ 59,90</span>
+
+            <button onclick="adicionarCarrinho('Chapa Mista Especial',59.9)">
+                Adicionar
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- HAMBÚRGUERES -->
+
+    <h3 class="categoria">
+        🍔 Hambúrgueres
+    </h3>
+
+    <div class="produtos">
+
+        <div class="produto">
+
+            <img src="img/hamburguer.jpg" alt="Hambúrguer">
+
+            <h3>X-Bacon Artesanal</h3>
+
+            <p>
+                Hambúrguer artesanal com bacon crocante.
+            </p>
+
+            <span>R$ 22,00</span>
+
+            <button onclick="adicionarCarrinho('X-Bacon Artesanal',22)">
+                Adicionar
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- BEBIDAS -->
+
+    <h3 class="categoria">
+        🥤 Bebidas
+    </h3>
+
+    <div class="produtos">
+
+        <div class="produto">
+
+            <img src="img/milkshake.jpg" alt="Milk Shake">
+
+            <h3>Milk Shake Especial</h3>
+
+            <p>
+                Cremoso e irresistível.
+            </p>
+
+            <span>R$ 15,00</span>
+
+            <button onclick="adicionarCarrinho('Milk Shake Especial',15)">
+                Adicionar
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="avaliacoes">
+
+    <h2>O Que Nossos Clientes Dizem</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <h4>Mariana Oliveira</h4>
+
+            <p>
+                Ambiente incrível e atendimento excelente.
+                A melhor taça que já experimentei.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <h4>Carlos Henrique</h4>
+
+            <p>
+                Lugar bonito, organizado e com produtos
+                de muita qualidade.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>⭐⭐⭐⭐⭐</h3>
+
+            <h4>Fernanda Souza</h4>
+
+            <p>
+                Ótimo local para vir com a família.
+                Área de lazer muito agradável.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="localizacao">
+
+    <h2>Onde Estamos</h2>
+
+    <p>
+        Clique abaixo para visualizar nossa localização.
+    </p>
+
+    <button class="btn" onclick="toggleMapa()">
+        📍 Ver Localização
+    </button>
+
+    <div id="mapa">
+
+        <iframe
+        src="https://www.google.com/maps?q=Açaí+Expresso+da+Lara+Palmas+TO&output=embed"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<section id="contato">
+
+    <h2>Contato</h2>
+
+    <p>📍 Palmas - TO</p>
+
+    <p>📞 (63) 98488-1351</p>
+
+    <p>🕒 Atendimento diário</p>
+
+    <a
+    href="https://wa.me/5563984881351"
+    target="_blank"
+    class="btn">
+
+        Falar no WhatsApp
+
+    </a>
+
+</section>
+
+<div id="carrinho">
+
+    <h3>Minha Sacola</h3>
+
+    <div id="itens"></div>
+
+    <h4 id="total">
+        Total: R$ 0,00
+    </h4>
+
+    <button
+    class="finalizar"
+    onclick="finalizarPedido()">
+
+        Finalizar Pedido
+
+    </button>
+
+</div>
+
+<footer>
+
+    <img src="img/logo.png" alt="Logo">
+
+    <p>
+        © 2026 Açaí Expresso da Lara
+    </p>
+
+    <p>
+        Projeto desenvolvido para fins acadêmicos.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
